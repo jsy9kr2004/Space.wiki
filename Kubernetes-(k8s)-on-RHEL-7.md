@@ -76,7 +76,8 @@ metalink를 참조하는 mirrorlist를 주석처리하고, 그 위의 baseurl을
 
 
 - yum 수행 시 http://www.cert.org/forensics/repository/centos/cert/7Server/x86_64/repodata/repomd.xml: [Errno 14] HTTPS Error 301 - Moved Permanently 에러 출력
+
 /etc/yum.repos.d 에서 찾지 못한 링크 제거 이후
-    $ yum clean all 
-    $ yum repolist
+>    $ yum clean all 
+>    $ yum repolist
 새로 repolist update
