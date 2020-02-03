@@ -59,8 +59,10 @@ Trouble Shooting
 > Cannot retrieve metalink for repository: epel/x86_64. Please verify its path and try again
 
 /etc/yum.repos.d/epel.repo 파일을 아래와 같이 편집
-    metalink를 참조하는 mirrorlist를 주석처리하고, 그 위의 baseurl을 그대로 사용하도록 주석해제한다
-    (내용에서는 mirrorlist로 되어 있으나, 실제 파일에서는 metalist 라는 이름으로 되어 있었음)
+
+metalink를 참조하는 mirrorlist를 주석처리하고, 그 위의 baseurl을 그대로 사용하도록 주석해제한다
+
+(내용에서는 mirrorlist로 되어 있으나, 실제 파일에서는 metalist 라는 이름으로 되어 있었음)
 
     [epel]
     name=Extra Packages for Enterprise Linux 6 - $basearch
