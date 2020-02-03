@@ -29,8 +29,7 @@ Prerequisites
 
 Trouble Shooting
 ---
-- yum 수행 시 Error
-1. yum search cache 수행 시 결과가 나오지 않으며, yum repolist 수행시 아래와 같은 에러
+- yum search cache 수행 시 결과가 나오지 않으며, yum repolist 수행시 아래와 같은 에러
 > One of the configured repositories failed (Unknown),
 > and yum doesn't have enough cached data to continue. At this point the only
 > safe thing yum can do is fail. There are a few ways to work "fix" this:
@@ -74,3 +73,10 @@ metalink를 참조하는 mirrorlist를 주석처리하고, 그 위의 baseurl을
     gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
 
 [[출처] : Linux EPEL 설치 (metalink 에러 조치)](https://everydayminder.wordpress.com/2013/11/15/linux-epel-%EC%84%A4%EC%B9%98-metalink-%EC%97%90%EB%9F%AC-%EC%A1%B0%EC%B9%98/)
+
+
+- yum 수행 시 http://www.cert.org/forensics/repository/centos/cert/7Server/x86_64/repodata/repomd.xml: [Errno 14] HTTPS Error 301 - Moved Permanently 에러 출력
+/etc/yum.repos.d 에서 찾지 못한 링크 제거 이후
+    $ yum clean all 
+    $ yum repolist
+새로 repolist update
