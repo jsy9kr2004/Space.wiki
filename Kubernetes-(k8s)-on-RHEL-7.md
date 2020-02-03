@@ -62,13 +62,13 @@ Trouble Shooting
 metalink를 참조하는 mirrorlist를 주석처리하고, 그 위의 baseurl을 그대로 사용하도록 주석해제한다
 (내용에서는 mirrorlist로 되어 있으나, 실제 파일에서는 metalist 라는 이름으로 되어 있었음)
 
-    > [epel]
-    > name=Extra Packages for Enterprise Linux 6 - $basearch
-    > baseurl=http://download.fedoraproject.org/pub/epel/6/$basearch
-    > #mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-6&arch=$basearch
-    > failovermethod=priority
-    > enabled=1
-    > gpgcheck=1
-    > gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
+    [epel]
+    name=Extra Packages for Enterprise Linux 6 - $basearch
+    baseurl=http://download.fedoraproject.org/pub/epel/6/$basearch
+    #mirrorlist=https://mirrors.fedoraproject.org/metalink?repo=epel-6&arch=$basearch
+    failovermethod=priority
+    enabled=1
+    gpgcheck=1
+    gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-EPEL-6
 
 [[출처] : Linux EPEL 설치 (metalink 에러 조치)](https://everydayminder.wordpress.com/2013/11/15/linux-epel-%EC%84%A4%EC%B9%98-metalink-%EC%97%90%EB%9F%AC-%EC%A1%B0%EC%B9%98/)
